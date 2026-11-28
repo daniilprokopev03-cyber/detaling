@@ -1,0 +1,1762 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Детейлинг-центр «LUX Detailing» — Новомосковск | Химчистка, полировка, керамика</title>
+<meta name="description" content="Детейлинг-центр в Новомосковске: химчистка салона, полировка кузова, керамическое покрытие и бронирование плёнкой. Гарантия на все работы.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ===================== БАЗА ===================== */
+:root{
+  --bg:#08090b;
+  --bg-2:#0d0f13;
+  --card:#12141a;
+  --line:rgba(255,255,255,.08);
+  --line-strong:rgba(255,255,255,.16);
+  --text:#f2f3f5;
+  --muted:#98a0ac;
+  --gold:#e5b769;
+  --gold-2:#f7dca6;
+  --gold-3:#c99b45;
+  --radius:22px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body{
+  font-family:'Manrope',system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+img,svg{display:block}
+a{color:inherit;text-decoration:none}
+button,input{font-family:inherit}
+
+.container{
+  width:100%;
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 24px;
+}
+
+h1,h2,h3,.display{
+  font-family:'Unbounded','Manrope',sans-serif;
+  font-weight:600;
+  line-height:1.12;
+  letter-spacing:-.02em;
+}
+
+.grad-text{
+  background:linear-gradient(120deg,#f7dca6 0%,#e5b769 55%,#c99b45 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+/* ===================== КНОПКИ ===================== */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:17px 34px;
+  border-radius:14px;
+  font-weight:700;
+  font-size:15px;
+  letter-spacing:.01em;
+  border:none;
+  cursor:pointer;
+  transition:transform .25s ease, box-shadow .25s ease, background .25s ease, border-color .25s ease;
+  white-space:nowrap;
+}
+
+.btn-primary{
+  background:linear-gradient(135deg,#f7dca6 0%,#e5b769 55%,#c99b45 100%);
+  color:#14100a;
+  box-shadow:0 12px 34px -14px rgba(229,183,105,.85);
+}
+.btn-primary:hover{
+  transform:translateY(-2px);
+  box-shadow:0 20px 44px -16px rgba(229,183,105,1);
+}
+.btn-primary:active{transform:translateY(0)}
+
+.btn-ghost{
+  background:rgba(255,255,255,.035);
+  border:1px solid var(--line-strong);
+  color:var(--text);
+  backdrop-filter:blur(12px);
+}
+.btn-ghost:hover{
+  background:rgba(255,255,255,.08);
+  border-color:rgba(255,255,255,.3);
+  transform:translateY(-2px);
+}
+
+.btn-full{width:100%}
+
+/* ===================== НАВИГАЦИЯ ===================== */
+.nav{
+  position:fixed;
+  top:0;left:0;right:0;
+  z-index:100;
+  padding:16px 0;
+  transition:padding .3s ease, background .3s ease, border-color .3s ease;
+  border-bottom:1px solid transparent;
+}
+.nav.scrolled{
+  padding:10px 0;
+  background:rgba(8,9,11,.78);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border-bottom-color:var(--line);
+}
+.nav-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+.logo{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  font-family:'Unbounded',sans-serif;
+  font-weight:600;
+  font-size:16px;
+  letter-spacing:-.01em;
+}
+.logo-mark{
+  width:38px;height:38px;
+  border-radius:11px;
+  display:grid;place-items:center;
+  background:linear-gradient(140deg,#f7dca6,#c99b45);
+  color:#14100a;
+  font-size:16px;
+  font-weight:800;
+  flex-shrink:0;
+}
+.logo small{
+  display:block;
+  font-family:'Manrope',sans-serif;
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-top:-2px;
+}
+
+.nav-links{
+  display:flex;
+  gap:32px;
+  font-size:14px;
+  font-weight:600;
+  color:var(--muted);
+}
+.nav-links a{transition:color .2s}
+.nav-links a:hover{color:var(--text)}
+
+.nav-right{display:flex;align-items:center;gap:18px}
+.nav-phone{
+  font-weight:700;
+  font-size:15px;
+  letter-spacing:.01em;
+  transition:color .2s;
+}
+.nav-phone:hover{color:var(--gold)}
+.nav .btn{padding:12px 22px;font-size:14px;border-radius:11px}
+
+/* ===================== HERO ===================== */
+.hero{
+  position:relative;
+  padding:186px 0 120px;
+  overflow:hidden;
+  background:
+    radial-gradient(900px 520px at 50% -8%, rgba(229,183,105,.16), transparent 62%),
+    radial-gradient(700px 500px at 88% 22%, rgba(120,90,255,.09), transparent 60%),
+    var(--bg);
+}
+.hero::before{
+  content:'';
+  position:absolute;inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.028) 1px, transparent 1px);
+  background-size:70px 70px;
+  -webkit-mask-image:radial-gradient(ellipse 75% 60% at 50% 0%, #000 20%, transparent 78%);
+  mask-image:radial-gradient(ellipse 75% 60% at 50% 0%, #000 20%, transparent 78%);
+  pointer-events:none;
+}
+.hero-glow{
+  position:absolute;
+  width:620px;height:620px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(229,183,105,.18), transparent 68%);
+  top:-280px;left:50%;
+  transform:translateX(-50%);
+  filter:blur(40px);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;text-align:center}
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:9px 18px;
+  border-radius:100px;
+  border:1px solid rgba(229,183,105,.32);
+  background:rgba(229,183,105,.07);
+  font-size:12.5px;
+  font-weight:700;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  color:var(--gold-2);
+  margin-bottom:30px;
+}
+.badge .dot{
+  width:6px;height:6px;
+  border-radius:50%;
+  background:var(--gold);
+  box-shadow:0 0 0 4px rgba(229,183,105,.18);
+  animation:pulse 2.4s ease-in-out infinite;
+}
+@keyframes pulse{
+  0%,100%{opacity:1;transform:scale(1)}
+  50%{opacity:.45;transform:scale(.82)}
+}
+
+.hero h1{
+  font-size:clamp(34px,5.4vw,66px);
+  margin-bottom:24px;
+  letter-spacing:-.035em;
+}
+.hero-sub{
+  max-width:660px;
+  margin:0 auto 40px;
+  font-size:clamp(15px,1.55vw,18.5px);
+  color:var(--muted);
+  line-height:1.65;
+}
+.hero-sub strong{color:var(--text);font-weight:700}
+
+.hero-actions{
+  display:flex;
+  gap:14px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-bottom:72px;
+}
+
+.hero-stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:0;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  max-width:900px;
+  margin:0 auto;
+  border-radius:20px;
+  overflow:hidden;
+  background:rgba(255,255,255,.015);
+}
+.stat{
+  padding:30px 16px;
+  text-align:center;
+  border-right:1px solid var(--line);
+}
+.stat:last-child{border-right:none}
+.stat-value{
+  font-family:'Unbounded',sans-serif;
+  font-size:clamp(22px,2.8vw,32px);
+  font-weight:600;
+  letter-spacing:-.03em;
+  line-height:1.1;
+}
+.stat-label{
+  font-size:12.5px;
+  color:var(--muted);
+  margin-top:7px;
+  font-weight:500;
+}
+
+/* ===================== СЕКЦИИ ===================== */
+.section{padding:110px 0;position:relative}
+.section-head{
+  max-width:680px;
+  margin-bottom:56px;
+}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+
+.eyebrow{
+  display:inline-block;
+  font-size:12.5px;
+  font-weight:800;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:16px;
+}
+.section-head h2{
+  font-size:clamp(27px,3.9vw,44px);
+  margin-bottom:16px;
+  letter-spacing:-.03em;
+}
+.section-head p{
+  color:var(--muted);
+  font-size:16.5px;
+  line-height:1.65;
+}
+
+/* ===================== УСЛУГИ ===================== */
+.services{background:linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 55%, var(--bg) 100%)}
+
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.service-card{
+  position:relative;
+  padding:34px 26px 30px;
+  border-radius:var(--radius);
+  background:linear-gradient(180deg, rgba(255,255,255,.05) 0%, rgba(255,255,255,.014) 100%);
+  border:1px solid var(--line);
+  transition:transform .35s cubic-bezier(.22,.8,.3,1), border-color .35s, box-shadow .35s, background .35s;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+.service-card::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;right:0;
+  height:1px;
+  background:linear-gradient(90deg, transparent, rgba(229,183,105,.55), transparent);
+  opacity:0;
+  transition:opacity .35s;
+}
+.service-card:hover{
+  transform:translateY(-8px);
+  border-color:rgba(229,183,105,.42);
+  background:linear-gradient(180deg, rgba(229,183,105,.085) 0%, rgba(255,255,255,.02) 100%);
+  box-shadow:0 32px 60px -34px rgba(229,183,105,.55);
+}
+.service-card:hover::before{opacity:1}
+
+.service-icon{
+  width:52px;height:52px;
+  border-radius:15px;
+  display:grid;place-items:center;
+  background:linear-gradient(145deg, rgba(229,183,105,.19), rgba(229,183,105,.05));
+  border:1px solid rgba(229,183,105,.24);
+  color:var(--gold-2);
+  margin-bottom:22px;
+}
+.service-icon svg{width:25px;height:25px}
+
+.service-card h3{
+  font-size:17.5px;
+  margin-bottom:10px;
+  letter-spacing:-.02em;
+}
+.service-card p{
+  font-size:14px;
+  color:var(--muted);
+  line-height:1.6;
+  margin-bottom:22px;
+  flex-grow:1;
+}
+.service-price{
+  display:flex;
+  align-items:baseline;
+  gap:7px;
+  padding-top:18px;
+  border-top:1px solid var(--line);
+}
+.service-price .from{
+  font-size:12px;
+  color:var(--muted);
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+}
+.service-price .val{
+  font-family:'Unbounded',sans-serif;
+  font-size:20px;
+  font-weight:600;
+  color:var(--gold-2);
+  letter-spacing:-.02em;
+}
+
+/* ===================== КАЛЬКУЛЯТОР ===================== */
+.calculator{
+  background:
+    radial-gradient(800px 500px at 15% 0%, rgba(229,183,105,.07), transparent 62%),
+    var(--bg-2);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+
+.calc-wrap{
+  display:grid;
+  grid-template-columns:1.45fr 1fr;
+  gap:26px;
+  align-items:start;
+}
+
+.calc-form{
+  padding:36px;
+  border-radius:var(--radius);
+  background:linear-gradient(180deg, rgba(255,255,255,.042), rgba(255,255,255,.012));
+  border:1px solid var(--line);
+}
+
+.calc-block + .calc-block{margin-top:36px}
+
+.calc-step{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-family:'Unbounded',sans-serif;
+  font-size:14.5px;
+  font-weight:600;
+  letter-spacing:-.01em;
+  margin-bottom:20px;
+}
+.calc-step span{
+  display:inline-grid;
+  place-items:center;
+  width:28px;height:28px;
+  border-radius:9px;
+  background:rgba(229,183,105,.13);
+  border:1px solid rgba(229,183,105,.28);
+  color:var(--gold-2);
+  font-size:11.5px;
+  font-weight:700;
+  flex-shrink:0;
+}
+
+/* выбор класса */
+.class-options{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+.class-opt{position:relative;display:block}
+.class-opt input{
+  position:absolute;
+  opacity:0;
+  pointer-events:none;
+}
+.class-opt-inner{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:11px;
+  padding:22px 10px 18px;
+  border-radius:16px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.022);
+  cursor:pointer;
+  transition:all .25s ease;
+  font-size:13.5px;
+  font-weight:700;
+  color:var(--muted);
+  text-align:center;
+  user-select:none;
+}
+.class-opt-inner svg{
+  width:34px;height:34px;
+  stroke:currentColor;
+  fill:none;
+  stroke-width:1.4;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  transition:stroke .25s;
+}
+.class-opt-inner:hover{
+  border-color:rgba(255,255,255,.22);
+  background:rgba(255,255,255,.05);
+  color:var(--text);
+}
+.class-opt input:checked + .class-opt-inner{
+  border-color:var(--gold);
+  background:linear-gradient(180deg, rgba(229,183,105,.16), rgba(229,183,105,.05));
+  color:var(--gold-2);
+  box-shadow:0 0 0 3px rgba(229,183,105,.11), 0 14px 30px -18px rgba(229,183,105,.9);
+}
+
+/* услуги в калькуляторе */
+.svc-list{display:flex;flex-direction:column;gap:10px}
+
+.svc{
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  padding:16px 18px;
+  border-radius:14px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.02);
+  cursor:pointer;
+  transition:all .22s ease;
+  user-select:none;
+}
+.svc:hover{
+  border-color:rgba(255,255,255,.2);
+  background:rgba(255,255,255,.045);
+}
+.svc input{
+  position:absolute;
+  opacity:0;
+  pointer-events:none;
+}
+.svc-check{
+  width:23px;height:23px;
+  border-radius:7px;
+  border:1.5px solid rgba(255,255,255,.22);
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  transition:all .22s ease;
+  background:rgba(255,255,255,.03);
+}
+.svc-check svg{
+  width:13px;height:13px;
+  stroke:#14100a;
+  stroke-width:3;
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  opacity:0;
+  transform:scale(.5);
+  transition:all .22s ease;
+}
+.svc input:checked ~ .svc-check{
+  background:linear-gradient(140deg,#f7dca6,#e5b769);
+  border-color:var(--gold);
+}
+.svc input:checked ~ .svc-check svg{opacity:1;transform:scale(1)}
+
+.svc-name{
+  flex:1;
+  font-size:14.5px;
+  font-weight:600;
+  transition:color .22s;
+}
+.svc-price{
+  font-size:14px;
+  font-weight:700;
+  color:var(--muted);
+  white-space:nowrap;
+  transition:color .22s;
+}
+.svc input:checked ~ .svc-price{color:var(--gold-2)}
+.svc input:checked ~ .svc-name{color:var(--text)}
+.svc:has(input:checked){
+  border-color:rgba(229,183,105,.42);
+  background:linear-gradient(90deg, rgba(229,183,105,.09), rgba(229,183,105,.02));
+}
+
+/* итог */
+.calc-summary{
+  position:sticky;
+  top:100px;
+  padding:34px 30px;
+  border-radius:var(--radius);
+  background:linear-gradient(165deg, rgba(229,183,105,.13) 0%, rgba(255,255,255,.03) 42%, rgba(255,255,255,.015) 100%);
+  border:1px solid rgba(229,183,105,.24);
+  box-shadow:0 34px 70px -46px rgba(229,183,105,.9);
+}
+.summary-head{
+  font-size:12.5px;
+  font-weight:800;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:14px;
+}
+.summary-total{
+  font-family:'Unbounded',sans-serif;
+  font-size:clamp(32px,4vw,44px);
+  font-weight:600;
+  letter-spacing:-.035em;
+  line-height:1;
+  display:flex;
+  align-items:baseline;
+  gap:8px;
+  transition:color .2s;
+}
+.summary-total .cur{font-size:.5em;color:var(--gold)}
+.summary-total.zero{color:var(--muted)}
+
+.summary-items{
+  list-style:none;
+  margin:22px 0;
+  padding:0;
+  display:flex;
+  flex-direction:column;
+  gap:9px;
+  border-top:1px solid rgba(255,255,255,.09);
+  padding-top:20px;
+  min-height:0;
+}
+.summary-items li{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  font-size:13.5px;
+  color:var(--muted);
+  animation:fadeIn .3s ease;
+}
+.summary-items li b{color:var(--text);font-weight:700;white-space:nowrap}
+.summary-empty{
+  font-size:13.5px;
+  color:var(--muted);
+  border-top:1px solid rgba(255,255,255,.09);
+  padding-top:20px;
+  margin:22px 0;
+}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+.summary-note{
+  font-size:12px;
+  color:var(--muted);
+  text-align:center;
+  margin-top:14px;
+  line-height:1.5;
+}
+
+/* ===================== ОТЗЫВЫ ===================== */
+.reviews{background:var(--bg)}
+
+.reviews-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.review-card{
+  position:relative;
+  padding:32px 28px;
+  border-radius:var(--radius);
+  background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+  border:1px solid var(--line);
+  display:flex;
+  flex-direction:column;
+  transition:transform .35s, border-color .35s, box-shadow .35s;
+}
+.review-card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(229,183,105,.3);
+  box-shadow:0 30px 60px -40px rgba(229,183,105,.6);
+}
+.quote-mark{
+  font-family:'Unbounded',sans-serif;
+  font-size:56px;
+  line-height:.7;
+  color:rgba(229,183,105,.28);
+  margin-bottom:16px;
+  font-weight:700;
+}
+.stars{
+  display:flex;
+  gap:3px;
+  margin-bottom:16px;
+  color:var(--gold);
+}
+.stars svg{width:16px;height:16px;fill:currentColor}
+.review-text{
+  font-size:14.5px;
+  line-height:1.68;
+  color:#c9ced6;
+  flex-grow:1;
+  margin-bottom:24px;
+}
+.review-author{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  padding-top:20px;
+  border-top:1px solid var(--line);
+}
+.avatar{
+  width:44px;height:44px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  font-family:'Unbounded',sans-serif;
+  font-weight:600;
+  font-size:15px;
+  color:#14100a;
+  background:linear-gradient(140deg,#f7dca6,#c99b45);
+  flex-shrink:0;
+}
+.author-name{font-size:14.5px;font-weight:700}
+.author-car{font-size:12.5px;color:var(--muted)}
+
+/* ===================== КОНТАКТЫ ===================== */
+.contacts{
+  background:linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 100%);
+  border-top:1px solid var(--line);
+}
+
+.contacts-grid{
+  display:grid;
+  grid-template-columns:1fr 1.05fr;
+  gap:26px;
+  align-items:stretch;
+}
+
+.contact-card{
+  padding:38px 34px;
+  border-radius:var(--radius);
+  background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+  border:1px solid var(--line);
+  display:flex;
+  flex-direction:column;
+}
+.contact-card h2{
+  font-size:clamp(24px,3vw,32px);
+  margin-bottom:14px;
+  letter-spacing:-.03em;
+}
+.contact-card > p{
+  color:var(--muted);
+  font-size:15px;
+  margin-bottom:28px;
+  line-height:1.6;
+}
+
+.info-list{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  margin-bottom:32px;
+}
+.info-item{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  font-size:14.5px;
+}
+.info-item .ico{
+  width:36px;height:36px;
+  border-radius:11px;
+  display:grid;place-items:center;
+  background:rgba(229,183,105,.1);
+  border:1px solid rgba(229,183,105,.22);
+  color:var(--gold-2);
+  flex-shrink:0;
+}
+.info-item .ico svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.info-item .lbl{font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.info-item .val{font-weight:700;font-size:15px}
+.info-item a.val:hover{color:var(--gold)}
+
+/* форма */
+.form-title{
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:16px;
+}
+.field{margin-bottom:14px}
+.field label{
+  display:block;
+  font-size:12.5px;
+  font-weight:700;
+  color:var(--muted);
+  margin-bottom:7px;
+  letter-spacing:.02em;
+}
+.field input{
+  width:100%;
+  padding:15px 18px;
+  border-radius:13px;
+  border:1px solid var(--line-strong);
+  background:rgba(255,255,255,.035);
+  color:var(--text);
+  font-size:15px;
+  font-weight:500;
+  outline:none;
+  transition:border-color .22s, background .22s, box-shadow .22s;
+}
+.field input::placeholder{color:#5d6570}
+.field input:focus{
+  border-color:var(--gold);
+  background:rgba(229,183,105,.06);
+  box-shadow:0 0 0 3px rgba(229,183,105,.12);
+}
+.field input.error{border-color:#e05a5a;box-shadow:0 0 0 3px rgba(224,90,90,.12)}
+
+.form-note{
+  font-size:11.5px;
+  color:#6d7480;
+  margin-top:14px;
+  line-height:1.5;
+  text-align:center;
+}
+
+/* карта */
+.map-wrap{
+  position:relative;
+  border-radius:var(--radius);
+  overflow:hidden;
+  border:1px solid var(--line);
+  min-height:520px;
+  background:var(--card);
+}
+.map-wrap iframe{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  border:0;
+  filter:grayscale(.55) contrast(1.06) brightness(.98);
+}
+.map-badge{
+  position:absolute;
+  left:18px;bottom:18px;
+  z-index:2;
+  padding:13px 18px;
+  border-radius:13px;
+  background:rgba(8,9,11,.82);
+  backdrop-filter:blur(14px);
+  border:1px solid var(--line-strong);
+  font-size:13px;
+  font-weight:700;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.map-badge .dot{
+  width:8px;height:8px;
+  border-radius:50%;
+  background:var(--gold);
+  box-shadow:0 0 0 4px rgba(229,183,105,.2);
+}
+.map-badge small{display:block;font-weight:500;color:var(--muted);font-size:11.5px;margin-top:1px}
+
+/* ===================== МОДАЛЬНОЕ ОКНО ===================== */
+.modal-overlay{
+  position:fixed;
+  inset:0;
+  z-index:200;
+  background:rgba(8,9,11,.78);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  display:grid;
+  place-items:center;
+  padding:20px;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .35s ease, visibility .35s ease;
+}
+.modal-overlay.open{
+  opacity:1;
+  visibility:visible;
+}
+
+.modal-card{
+  position:relative;
+  width:100%;
+  max-width:440px;
+  padding:46px 36px 34px;
+  border-radius:26px;
+  background:linear-gradient(165deg, rgba(229,183,105,.15) 0%, rgba(255,255,255,.045) 42%, rgba(255,255,255,.015) 100%);
+  border:1px solid rgba(229,183,105,.34);
+  box-shadow:0 50px 120px -34px rgba(0,0,0,.85), 0 0 0 1px rgba(255,255,255,.04) inset;
+  text-align:center;
+  transform:translateY(24px) scale(.95);
+  transition:transform .45s cubic-bezier(.22,.8,.3,1);
+}
+.modal-overlay.open .modal-card{transform:none}
+
+.modal-close{
+  position:absolute;
+  top:16px;right:16px;
+  width:36px;height:36px;
+  border-radius:10px;
+  border:1px solid var(--line-strong);
+  background:rgba(255,255,255,.04);
+  color:var(--muted);
+  cursor:pointer;
+  display:grid;place-items:center;
+  transition:background .2s, color .2s, border-color .2s;
+}
+.modal-close:hover{
+  background:rgba(255,255,255,.1);
+  border-color:rgba(255,255,255,.28);
+  color:var(--text);
+}
+.modal-close svg{width:16px;height:16px;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round}
+
+.modal-check{
+  width:78px;height:78px;
+  border-radius:50%;
+  margin:0 auto 24px;
+  display:grid;place-items:center;
+  background:linear-gradient(140deg,#f7dca6,#c99b45);
+  color:#14100a;
+  box-shadow:0 16px 44px -10px rgba(229,183,105,.75);
+  animation:checkPop .55s cubic-bezier(.34,1.56,.64,1) both;
+  animation-delay:.15s;
+}
+.modal-check svg{
+  width:38px;height:38px;
+  stroke:currentColor;
+  stroke-width:3;
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  stroke-dasharray:30;
+  stroke-dashoffset:30;
+  animation:drawCheck .5s ease forwards;
+  animation-delay:.55s;
+}
+@keyframes checkPop{
+  0%{transform:scale(.4);opacity:0}
+  100%{transform:scale(1);opacity:1}
+}
+@keyframes drawCheck{to{stroke-dashoffset:0}}
+
+.modal-title{
+  font-family:'Unbounded',sans-serif;
+  font-size:27px;
+  font-weight:600;
+  letter-spacing:-.02em;
+  margin-bottom:14px;
+  background:linear-gradient(120deg,#f7dca6 0%,#e5b769 55%,#c99b45 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.modal-text{
+  color:var(--muted);
+  font-size:15px;
+  line-height:1.7;
+  margin-bottom:28px;
+}
+.modal-text b{color:var(--text);font-weight:700}
+
+@media (max-width:480px){
+  .modal-card{padding:40px 22px 26px;border-radius:20px}
+  .modal-check{width:64px;height:64px}
+  .modal-check svg{width:30px;height:30px}
+  .modal-title{font-size:22px}
+  .modal-text{font-size:14px}
+}
+
+/* ===================== ФУТЕР ===================== */
+.footer{
+  padding:44px 0;
+  border-top:1px solid var(--line);
+  background:var(--bg);
+}
+.footer-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  flex-wrap:wrap;
+}
+.footer-copy{font-size:13px;color:#6d7480}
+.footer-links{display:flex;gap:24px;font-size:13px;color:var(--muted);font-weight:600}
+.footer-links a:hover{color:var(--gold)}
+
+/* ===================== АНИМАЦИИ ПОЯВЛЕНИЯ ===================== */
+.reveal{
+  opacity:0;
+  transform:translateY(28px);
+  transition:opacity .8s cubic-bezier(.22,.8,.3,1), transform .8s cubic-bezier(.22,.8,.3,1);
+}
+.reveal.visible{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* ===================== АДАПТИВ ===================== */
+@media (max-width:1080px){
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .reviews-grid{grid-template-columns:1fr}
+  .calc-wrap{grid-template-columns:1fr}
+  .calc-summary{position:static}
+  .contacts-grid{grid-template-columns:1fr}
+  .map-wrap{min-height:400px}
+}
+
+@media (max-width:860px){
+  .nav-links{display:none}
+  .hero{padding:150px 0 90px}
+  .section{padding:80px 0}
+}
+
+@media (max-width:620px){
+  .container{padding:0 18px}
+  .nav-right .btn{display:none}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:none}
+  .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}
+  .services-grid{grid-template-columns:1fr}
+  .class-options{grid-template-columns:1fr;gap:10px}
+  .class-opt-inner{flex-direction:row;justify-content:flex-start;padding:16px 18px}
+  .class-opt-inner svg{width:26px;height:26px}
+  .calc-form{padding:24px 20px}
+  .calc-summary{padding:26px 22px}
+  .contact-card{padding:28px 22px}
+  .svc{padding:14px 15px;gap:12px}
+  .svc-name{font-size:13.5px}
+  .svc-price{font-size:13px}
+  .hero-actions .btn{width:100%}
+  .footer-inner{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== НАВИГАЦИЯ ===================== -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark">LX</span>
+      <span>
+        LUX Detailing
+        <small>Новомосковск</small>
+      </span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#services">Услуги</a>
+      <a href="#calculator">Калькулятор</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="tel:+79005553210" class="nav-phone">+7 (900) 555-32-10</a>
+      <a href="#contacts" class="btn btn-primary">Записаться</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== ПЕРВЫЙ ЭКРАН ===================== -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="container hero-inner">
+
+    <div class="badge">
+      <span class="dot"></span>
+      Детейлинг-центр в Новомосковске
+    </div>
+
+    <h1>
+      Идеальное состояние<br>
+      <span class="grad-text">вашего автомобиля</span>
+    </h1>
+
+    <p class="hero-sub">
+      Профессиональная химчистка салона, восстановительная полировка, керамические покрытия
+      и бронирование плёнкой. Работаем только с <strong>сертифицированными материалами</strong>
+      и даём гарантию на каждый вид работ.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#calculator" class="btn btn-primary">
+        Рассчитать стоимость
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+        </svg>
+      </a>
+      <a href="#services" class="btn btn-ghost">Смотреть услуги</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-value grad-text">8 лет</div>
+        <div class="stat-label">на рынке детейлинга</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value grad-text">3500+</div>
+        <div class="stat-label">автомобилей обработано</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value grad-text">5 лет</div>
+        <div class="stat-label">гарантия на керамику</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value grad-text">4.9</div>
+        <div class="stat-label">рейтинг на картах</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== УСЛУГИ ===================== -->
+<section class="section services" id="services">
+  <div class="container">
+
+    <div class="section-head center reveal">
+      <span class="eyebrow">Наши услуги</span>
+      <h2>Полный уход за автомобилем <span class="grad-text">под ключ</span></h2>
+      <p>Каждая процедура выполняется мастерами с опытом от 5 лет. Используем оборудование и составы премиального сегмента.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Полировка -->
+      <article class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/>
+            <path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/>
+          </svg>
+        </div>
+        <h3>Полировка кузова</h3>
+        <p>Удаление царапин, голограмм и матовости. Восстанавливаем глубину цвета и заводской блеск ЛКП.</p>
+        <div class="service-price">
+          <span class="from">от</span>
+          <span class="val">6 000 ₽</span>
+        </div>
+      </article>
+
+      <!-- Химчистка -->
+      <article class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 20v-4.5A2.5 2.5 0 0 1 8.5 13h7a2.5 2.5 0 0 1 2.5 2.5V20"/>
+            <path d="M8 13V7a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6"/>
+            <path d="M4 20h16"/>
+          </svg>
+        </div>
+        <h3>Химчистка салона</h3>
+        <p>Глубокая чистка текстиля, кожи и пластика. Убираем пятна, запахи и следы эксплуатации.</p>
+        <div class="service-price">
+          <span class="from">от</span>
+          <span class="val">4 500 ₽</span>
+        </div>
+      </article>
+
+      <!-- Керамика -->
+      <article class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l7.5 3v6c0 4.6-3.1 7.9-7.5 9.3C7.6 19.9 4.5 16.6 4.5 12V6L12 3z"/>
+            <path d="M9 12l2.2 2.2L15.5 10"/>
+          </svg>
+        </div>
+        <h3>Керамика</h3>
+        <p>Защитное покрытие с гидрофобным эффектом. Блеск сохраняется до 5 лет, кузов легче мыть.</p>
+        <div class="service-price">
+          <span class="from">от</span>
+          <span class="val">15 000 ₽</span>
+        </div>
+      </article>
+
+      <!-- Бронирование -->
+      <article class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l9 4.6-9 4.6-9-4.6L12 3z"/>
+            <path d="M3 12.4l9 4.6 9-4.6"/>
+            <path d="M3 17.2l9 4.6 9-4.6"/>
+          </svg>
+        </div>
+        <h3>Бронирование плёнкой</h3>
+        <p>Защита кузова и фар от сколов, песка и реагентов. Прозрачная плёнка премиум-класса.</p>
+        <div class="service-price">
+          <span class="from">от</span>
+          <span class="val">25 000 ₽</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КАЛЬКУЛЯТОР ===================== -->
+<section class="section calculator" id="calculator">
+  <div class="container">
+
+    <div class="section-head center reveal">
+      <span class="eyebrow">Калькулятор</span>
+      <h2>Рассчитайте стоимость <span class="grad-text">за 10 секунд</span></h2>
+      <p>Выберите класс автомобиля и нужные услуги — цена пересчитается автоматически.</p>
+    </div>
+
+    <div class="calc-wrap reveal">
+
+      <!-- левая часть -->
+      <div class="calc-form">
+
+        <div class="calc-block">
+          <div class="calc-step"><span>01</span> Класс автомобиля</div>
+          <div class="class-options">
+
+            <label class="class-opt">
+              <input type="radio" name="carClass" value="sedan" checked>
+              <span class="class-opt-inner">
+                <svg viewBox="0 0 24 24" stroke="currentColor">
+                  <path d="M3 15.5V12l2.2-4.2A2 2 0 0 1 7 6.8h10a2 2 0 0 1 1.8 1l2.2 4.2v3.5"/>
+                  <path d="M3 15.5h18"/>
+                  <circle cx="7" cy="17.2" r="1.6"/>
+                  <circle cx="17" cy="17.2" r="1.6"/>
+                </svg>
+                <span>Седан</span>
+              </span>
+            </label>
+
+            <label class="class-opt">
+              <input type="radio" name="carClass" value="crossover">
+              <span class="class-opt-inner">
+                <svg viewBox="0 0 24 24" stroke="currentColor">
+                  <path d="M3 15.5V11.6l2.4-3.6A2 2 0 0 1 7.1 7h9.8a2 2 0 0 1 1.7.9L21 11.6v3.9"/>
+                  <path d="M3 15.5h18"/>
+                  <path d="M9 7V5h6v2"/>
+                  <circle cx="7" cy="17.4" r="1.7"/>
+                  <circle cx="17" cy="17.4" r="1.7"/>
+                </svg>
+                <span>Кроссовер</span>
+              </span>
+            </label>
+
+            <label class="class-opt">
+              <input type="radio" name="carClass" value="suv">
+              <span class="class-opt-inner">
+                <svg viewBox="0 0 24 24" stroke="currentColor">
+                  <path d="M2.5 15.5v-4.4l2.6-3.4A2 2 0 0 1 6.7 6.8h10.6a2 2 0 0 1 1.6.9l2.6 3.4v4.4"/>
+                  <path d="M2.5 15.5h19"/>
+                  <path d="M8 6.8V4.6h8v2.2"/>
+                  <circle cx="6.6" cy="17.6" r="1.9"/>
+                  <circle cx="17.4" cy="17.6" r="1.9"/>
+                </svg>
+                <span>Внедорожник</span>
+              </span>
+            </label>
+
+          </div>
+        </div>
+
+        <div class="calc-block">
+          <div class="calc-step"><span>02</span> Выберите услуги</div>
+          <div class="svc-list">
+
+            <label class="svc">
+              <input type="checkbox" value="polish">
+              <span class="svc-check">
+                <svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              </span>
+              <span class="svc-name">Полировка кузова</span>
+              <span class="svc-price" data-price="polish">6 000 ₽</span>
+            </label>
+
+            <label class="svc">
+              <input type="checkbox" value="interior">
+              <span class="svc-check">
+                <svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              </span>
+              <span class="svc-name">Химчистка салона</span>
+              <span class="svc-price" data-price="interior">4 500 ₽</span>
+            </label>
+
+            <label class="svc">
+              <input type="checkbox" value="ceramic">
+              <span class="svc-check">
+                <svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              </span>
+              <span class="svc-name">Керамическое покрытие</span>
+              <span class="svc-price" data-price="ceramic">15 000 ₽</span>
+            </label>
+
+            <label class="svc">
+              <input type="checkbox" value="armor">
+              <span class="svc-check">
+                <svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>
+              </span>
+              <span class="svc-name">Бронирование плёнкой</span>
+              <span class="svc-price" data-price="armor">25 000 ₽</span>
+            </label>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- правая часть -->
+      <aside class="calc-summary">
+        <div class="summary-head">Предварительная стоимость</div>
+        <div class="summary-total zero" id="calcTotal"><span id="totalValue">0</span><span class="cur">₽</span></div>
+
+        <ul class="summary-items" id="summaryItems"></ul>
+        <p class="summary-empty" id="summaryEmpty">Выберите хотя бы одну услугу, чтобы увидеть расчёт.</p>
+
+        <button class="btn btn-primary btn-full" id="calcCta" type="button">
+          Записаться на услугу
+        </button>
+        <p class="summary-note">Итоговая цена может отличаться — точная стоимость определяется после осмотра автомобиля.</p>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ОТЗЫВЫ ===================== -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+
+    <div class="section-head center reveal">
+      <span class="eyebrow">Отзывы</span>
+      <h2>Нам доверяют <span class="grad-text">свои автомобили</span></h2>
+      <p>Более 3500 обработанных машин и сотни постоянных клиентов в Новомосковске и области.</p>
+    </div>
+
+    <div class="reviews-grid">
+
+      <article class="review-card reveal">
+        <div class="quote-mark">“</div>
+        <div class="stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+        </div>
+        <p class="review-text">
+          Делала химчистку салона после поездки с двумя детьми и собакой. Результат превзошёл ожидания — салон как будто из салона. Отдельное спасибо за то, что показали все средства и объяснили, чем обрабатывают. Запах ушёл полностью, а прошло уже два месяца.
+        </p>
+        <div class="review-author">
+          <div class="avatar">АК</div>
+          <div>
+            <div class="author-name">Анна К.</div>
+            <div class="author-car">Hyundai Creta · Химчистка салона</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="quote-mark">“</div>
+        <div class="stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+        </div>
+        <p class="review-text">
+          Брал полировку + керамику на Camry. Машине 6 лет, было много мелких царапин по кузову. После работы цвет стал заметно глубже, а вода скатывается — мыть стало реально проще. Сделали за день, всё показали на фото до и после. Цену не завысили.
+        </p>
+        <div class="review-author">
+          <div class="avatar">ДС</div>
+          <div>
+            <div class="author-name">Дмитрий С.</div>
+            <div class="author-car">Toyota Camry · Полировка + керамика</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="quote-mark">“</div>
+        <div class="stars">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3 6.6 7.2.9-5.3 4.9 1.4 7.1L12 18l-6.3 3.5 1.4-7.1L1.8 9.5 9 8.6 12 2z"/></svg>
+        </div>
+        <p class="review-text">
+          Забронировал весь передок и фары на Discovery. Зимой летают камни и реагенты — плёнка уже отработала своё: поймал пару сколов, кузов целый. Клеили аккуратно, без пузырей и подворотов на кромках. Приятно, что не пришлось переделывать.
+        </p>
+        <div class="review-author">
+          <div class="avatar">СП</div>
+          <div>
+            <div class="author-name">Сергей П.</div>
+            <div class="author-car">Land Rover Discovery · Бронирование плёнкой</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КОНТАКТЫ + КАРТА ===================== -->
+<section class="section contacts" id="contacts">
+  <div class="container">
+
+    <div class="section-head center reveal">
+      <span class="eyebrow">Контакты</span>
+      <h2>Запишитесь на <span class="grad-text">удобное время</span></h2>
+      <p>Оставьте заявку — перезвоним в течение 15 минут, уточним детали и забронируем слот.</p>
+    </div>
+
+    <div class="contacts-grid">
+
+      <!-- карточка с формой -->
+      <div class="contact-card reveal">
+
+        <div class="info-list">
+          <div class="info-item">
+            <span class="ico">
+              <svg viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <div>
+              <div class="lbl">Адрес</div>
+              <div class="val">г. Новомосковск, ул. Комсомольская, 25</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="ico">
+              <svg viewBox="0 0 24 24"><path d="M21 16.9v2.6a2 2 0 0 1-2.2 2 19.6 19.6 0 0 1-8.5-3 19.3 19.3 0 0 1-6-6 19.6 19.6 0 0 1-3-8.6A2 2 0 0 1 3.3 2H6a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7 9.8a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7A2 2 0 0 1 21 16.9z"/></svg>
+            </span>
+            <div>
+              <div class="lbl">Телефон</div>
+              <a href="tel:+79005553210" class="val">+7 (900) 555-32-10</a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="ico">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 1.9"/></svg>
+            </span>
+            <div>
+              <div class="lbl">Режим работы</div>
+              <div class="val">Ежедневно, 09:00 – 21:00</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-title">Оставить заявку</div>
+
+        <form id="leadForm" novalidate>
+          <div class="field">
+            <label for="name">Ваше имя</label>
+            <input type="text" id="name" name="name" placeholder="Как к вам обращаться" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Отправить заявку</button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных</p>
+        </form>
+
+      </div>
+
+      <!-- карта -->
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?ll=38.2167%2C54.0106&z=14&pt=38.2167,54.0106,pm2rdm"
+          allowfullscreen
+          loading="lazy"
+          title="Детейлинг-центр на карте Новомосковска">
+        </iframe>
+        <div class="map-badge">
+          <span class="dot"></span>
+          <span>
+            LUX Detailing
+            <small>ул. Комсомольская, 25</small>
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ФУТЕР ===================== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark">LX</span>
+      <span>
+        LUX Detailing
+        <small>Новомосковск</small>
+      </span>
+    </a>
+    <div class="footer-links">
+      <a href="#services">Услуги</a>
+      <a href="#calculator">Калькулятор</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+    <div class="footer-copy">© 2025 LUX Detailing. Все права защищены.</div>
+  </div>
+</footer>
+
+<!-- ===================== МОДАЛЬНОЕ ОКНО ===================== -->
+<div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <div class="modal-check">
+      <svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg>
+    </div>
+
+    <h3 class="modal-title" id="modalTitle">Спасибо!</h3>
+    <p class="modal-text">Ваша заявка принята.<br>Перезвоним <b>в течение 15 минут</b> в рабочее время.</p>
+
+    <button class="btn btn-primary btn-full" id="modalOk" type="button">Отлично</button>
+  </div>
+</div>
+
+<script>
+/* =========================================================
+   ДАННЫЕ
+   ========================================================= */
+const SERVICES = {
+  polish:   { label: 'Полировка кузова',        prices: { sedan: 6000,  crossover: 7500,  suv: 9000  } },
+  interior: { label: 'Химчистка салона',         prices: { sedan: 4500,  crossover: 5500,  suv: 6500  } },
+  ceramic:  { label: 'Керамическое покрытие',    prices: { sedan: 15000, crossover: 18000, suv: 22000 } },
+  armor:    { label: 'Бронирование плёнкой',     prices: { sedan: 25000, crossover: 30000, suv: 35000 } }
+};
+
+const fmt = n => n.toLocaleString('ru-RU').replace(/\u00A0/g, ' ');
+
+/* =========================================================
+   НАВИГАЦИЯ — фон при скролле
+   ========================================================= */
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 30);
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+/* =========================================================
+   КАЛЬКУЛЯТОР
+   ========================================================= */
+const totalEl   = document.getElementById('totalValue');
+const totalBox  = document.getElementById('calcTotal');
+const itemsEl   = document.getElementById('summaryItems');
+const emptyEl   = document.getElementById('summaryEmpty');
+const priceTags = document.querySelectorAll('[data-price]');
+
+function getCarClass() {
+  const checked = document.querySelector('input[name="carClass"]:checked');
+  return checked ? checked.value : 'sedan';
+}
+
+function refreshPrices() {
+  const cls = getCarClass();
+  priceTags.forEach(el => {
+    const key = el.dataset.price;
+    el.textContent = fmt(SERVICES[key].prices[cls]) + ' ₽';
+  });
+}
+
+function recalc() {
+  const cls = getCarClass();
+  let total = 0;
+  const rows = [];
+
+  document.querySelectorAll('.svc input[type="checkbox"]').forEach(cb => {
+    if (!cb.checked) return;
+    const svc = SERVICES[cb.value];
+    if (!svc) return;
+    const price = svc.prices[cls];
+    total += price;
+    rows.push({ label: svc.label, price });
+  });
+
+  animateNumber(totalEl, total);
+
+  itemsEl.innerHTML = rows
+    .map(r => `<li><span>${r.label}</span><b>${fmt(r.price)} ₽</b></li>`)
+    .join('');
+
+  const isEmpty = rows.length === 0;
+  totalBox.classList.toggle('zero', isEmpty);
+  emptyEl.style.display = isEmpty ? 'block' : 'none';
+  itemsEl.style.display = isEmpty ? 'none' : 'flex';
+}
+
+let rafId = null;
+function animateNumber(el, target) {
+  const start = parseInt(el.textContent.replace(/\D/g, ''), 10) || 0;
+  if (start === target) { el.textContent = fmt(target); return; }
+
+  const duration = 380;
+  const t0 = performance.now();
+
+  if (rafId) cancelAnimationFrame(rafId);
+
+  const tick = now => {
+    const p = Math.min((now - t0) / duration, 1);
+    const eased = 1 - Math.pow(1 - p, 3);
+    const value = Math.round(start + (target - start) * eased);
+    el.textContent = fmt(value);
+    if (p < 1) rafId = requestAnimationFrame(tick);
+    else el.textContent = fmt(target);
+  };
+  rafId = requestAnimationFrame(tick);
+}
+
+document.querySelectorAll('input[name="carClass"]').forEach(r => {
+  r.addEventListener('change', () => { refreshPrices(); recalc(); });
+});
+
+document.querySelectorAll('.svc input[type="checkbox"]').forEach(cb => {
+  cb.addEventListener('change', recalc);
+});
+
+document.getElementById('calcCta').addEventListener('click', () => {
+  document.getElementById('contacts').scrollIntoView({ behavior: 'smooth' });
+  setTimeout(() => document.getElementById('name').focus({ preventScroll: true }), 700);
+});
+
+refreshPrices();
+recalc();
+
+/* =========================================================
+   МАСКА ТЕЛЕФОНА
+   ========================================================= */
+const phoneInput = document.getElementById('phone');
+
+phoneInput.addEventListener('input', e => {
+  let digits = e.target.value.replace(/\D/g, '');
+
+  if (digits.startsWith('8')) digits = '7' + digits.slice(1);
+  if (!digits.startsWith('7')) digits = '7' + digits;
+  digits = digits.slice(0, 11);
+
+  let out = '+7';
+  if (digits.length > 1) out += ' (' + digits.slice(1, 4);
+  if (digits.length >= 5) out += ') ' + digits.slice(4, 7);
+  if (digits.length >= 8) out += '-' + digits.slice(7, 9);
+  if (digits.length >= 10) out += '-' + digits.slice(9, 11);
+
+  e.target.value = digits.length > 1 ? out : '';
+  e.target.classList.remove('error');
+});
+
+phoneInput.addEventListener('focus', () => {
+  if (!phoneInput.value) phoneInput.value = '+7 (';
+});
+
+phoneInput.addEventListener('blur', () => {
+  if (phoneInput.value.replace(/\D/g, '').length <= 1) phoneInput.value = '';
+});
+
+/* =========================================================
+   МОДАЛЬНОЕ ОКНО
+   ========================================================= */
+const modalOverlay = document.getElementById('modalOverlay');
+const modalClose   = document.getElementById('modalClose');
+const modalOk      = document.getElementById('modalOk');
+
+function openModal() {
+  modalOverlay.classList.add('open');
+  modalOverlay.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+
+  const check = modalOverlay.querySelector('.modal-check');
+  const tick  = check.querySelector('svg');
+  check.style.animation = 'none';
+  tick.style.animation  = 'none';
+  void check.offsetWidth;
+  check.style.animation = '';
+  tick.style.animation  = '';
+
+  setTimeout(() => modalOk.focus(), 350);
+}
+
+function closeModal() {
+  modalOverlay.classList.remove('open');
+  modalOverlay.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+modalClose.addEventListener('click', closeModal);
+modalOk.addEventListener('click', closeModal);
+
+modalOverlay.addEventListener('click', e => {
+  if (e.target === modalOverlay) closeModal();
+});
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && modalOverlay.classList.contains('open')) closeModal();
+});
+
+/* =========================================================
+   ФОРМА ЗАЯВКИ
+   ========================================================= */
+const form = document.getElementById('leadForm');
+const nameInput = document.getElementById('name');
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  let valid = true;
+
+  if (nameInput.value.trim().length < 2) {
+    nameInput.classList.add('error');
+    valid = false;
+  } else {
+    nameInput.classList.remove('error');
+  }
+
+  const digits = phoneInput.value.replace(/\D/g, '');
+  if (digits.length < 11) {
+    phoneInput.classList.add('error');
+    valid = false;
+  } else {
+    phoneInput.classList.remove('error');
+  }
+
+  if (!valid) return;
+
+  openModal();
+
+  form.reset();
+  phoneInput.value = '';
+});
+
+nameInput.addEventListener('input', () => nameInput.classList.remove('error'));
+
+/* =========================================================
+   ПОЯВЛЕНИЕ БЛОКОВ ПРИ СКРОЛЛЕ
+   ========================================================= */
+const revealEls = document.querySelectorAll('.reveal');
+
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+  revealEls.forEach((el, i) => {
+    el.style.transitionDelay = `${(i % 4) * 70}ms`;
+    io.observe(el);
+  });
+} else {
+  revealEls.forEach(el => el.classList.add('visible'));
+}
+</script>
+
+</body>
+</html>
